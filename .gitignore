@@ -1,0 +1,6 @@
+outputs/
+tools/
+external/
+__pycache__/
+*.pyc
+.venv/

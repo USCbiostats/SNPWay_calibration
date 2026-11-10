@@ -1,0 +1,11 @@
+# Analysis scripts (Python 3.11)
+pandas==2.3.3
+numpy==2.4.6
+httpx==0.28.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+xlrd==2.0.2
+python-dotenv==1.2.2
+pydantic==2.13.4
+# e4_run.py and e4d_scz_run.py also import the SNPWay backend; install its backend/requirements.txt
+# in the same environment (see README, "SNPWay backend for the applications").
