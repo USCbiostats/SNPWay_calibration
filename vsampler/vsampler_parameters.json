@@ -1,0 +1,21 @@
+{
+ "software": "vSampler 1.0.2 (VariantSampler-1.0.2.jar; jar self-reports 1.1-SNAPSHOT), Sampler tool",
+ "jar_sha256": "97c29ac21d172ab217c2b7147ddf0e312f71fe6beb65b43e3c03549480e7c5fb",
+ "runtime": "Java 8, -Xms2g -Xmx8g",
+ "query": {"flag": "-Q:coordOnly", "file": "observed.coordOnly.tsv", "positions": 204, "build": "GRCh37",
+           "sha256": "105e076bf9af2f65999b4da291da67d8a9aef26d6af9818cbad74edc37f729b8"},
+ "database": {"flag": "-D", "file": "EUR.gz", "panel": "1000 Genomes Phase 3 EUR, GRCh37"},
+ "parameters": {"-SN": "300", "-MD": "D5", "-DD": "5000", "-GD": "5", "-GLD": "LD5", "-LDD": "50", "-LDB": "LD5",
+                "-VFS": "true", "-EI": "true", "-S": "20261027"},
+ "defaults_not_set": {"-CC": "false", "-RM": "false", "-AN": "1"},
+ "not_set": ["-GP", "-GCT", "-GCD", "-TS", "-CT", "-M"],
+ "seed": 20261027,
+ "panel_files": [
+  {"file": "EUR.gz", "bytes": 2255930784, "sha256": "9b0cce8501e458c14d5c2d3fbaf9b288fcdc8a67549cfeb0acaff5244c1fe5f0"},
+  {"file": "EUR.gz.vanno", "bytes": 162252979, "sha256": "71d1a682cf8c723ba0693c6690812dc89e326de7a214f8b341aac1c888a9282b"},
+  {"file": "EUR.gz.vanno.vi", "bytes": 1544219, "sha256": "d72fc549e20b5d69ee1b98f1f52934342085a881969ba43383017cc165ee8761"},
+  {"file": "EUR.maf.idx", "bytes": 179590, "sha256": "12d30c978ba45891a434f4013e8d5a9e83939e0e80b315640bf5926078c4fefc"}
+ ],
+ "output": {"file": "sampler.out.txt", "sha256": "1ded609acf8181964ecba2b3c9b5e780ef94c13c3bfd91ca6b03858b9acd8249"},
+ "command": "java -Xms2g -Xmx8g -jar VariantSampler-1.0.2.jar Sampler -Q:coordOnly observed.coordOnly.tsv -D EUR.gz -O vsampler_out -SN 300 -MD D5 -DD 5000 -GD 5 -GLD LD5 -LDD 50 -LDB LD5 -VFS true -EI true -S 20261027"
+}

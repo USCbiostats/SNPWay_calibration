@@ -1,0 +1,22 @@
+Sampler File: observed.coordOnly.tsv
+Database File: EUR.gz
+
+Exclude input SNPs: true
+Sampling across chromosomes: false
+Variant type specific: true
+Sample control number: 300
+Annotation number: 1
+MAF deviation: [-0.05, 0.05]
+
+Distance to closest tss deviation: [-5000, 5000]
+Gene density in ld: ld>0.5
+Gene density deviation: [-5, 5]
+Number of variants in LD: ld>0.5
+LD deviation: [-50, 50]
+Match coding/noncoding region: false
+Number of insufficient match: 34
+
+Proportion of insufficient match:  0.1667
+Median size of insufficient pool: 182.0
+Median proportion of of insufficient pool:  0.607
+Number of variants excluded: 0
