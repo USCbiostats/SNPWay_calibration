@@ -10,7 +10,7 @@ added on publication). It is a companion to SNPWay itself (https://github.com/US
 https://snpway.annoq.org): gene mapping uses unmodified copies of the SNPWay backend modules in
 `vendor/snpway_port/`, so gene lists match the tool.
 
-Repository: https://github.com/quemeb/SNPWay_calibration
+Repository: https://github.com/USCbiostats/SNPWay_calibration
 
 ## Environment
 
